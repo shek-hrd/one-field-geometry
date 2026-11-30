@@ -1,11 +1,14 @@
 # GitHub Pages Deployment Workflow
-# Deploys the static site to GitHub Pages on push to main
+# Deploys the static One Field Geometry site to GitHub Pages.
+# Triggers on pushes to the repository's default branch (kilo/cloudy-dragon-slz)
+# and on manual dispatch.
 
 name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: ['main']
+    branches:
+      - kilo/cloudy-dragon-slz
   workflow_dispatch:
 
 permissions:
@@ -14,20 +17,19 @@ permissions:
   id-token: write
 
 concurrency:
-  group: 'pages'
-  cancel-in-progress: false
+  group: pages
+  cancel-in-progress: true
 
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
       - name: Setup Pages
-        uses: actions/configure-pages@v4
+        uses: actions/configure-pages@v5
 
-      - name: Upload artifact
+      - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: '.'

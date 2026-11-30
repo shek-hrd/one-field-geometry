@@ -46,6 +46,27 @@ For each influence, apply:
 4. **Check units and equations** — where mathematical claims are made
 5. **Distinguish** plasma physics demonstrations from cosmological/particle physics extrapolations
 
+### Testable Quantities
+
+If the Primer Fields proposal is to be compared with standard electromagnetism and plasma physics, the following should be specified and measured:
+
+- **Field configuration:** the 3D shape of the magnetic field (bowl, null point, null line, closed field lines), measured with magnetic probes or field mapping.
+- **Boundary conditions:** the field values and currents at the chamber walls, electrodes, and any internal conductors.
+- **Field energy:** magnetic energy density $B^2/(2\mu_0)$ integrated over the volume, and its dependence on drive current and gas pressure.
+- **Stability:** whether the proposed structure persists, oscillates, or breaks up as drive parameters are varied; growth rates of any instabilities.
+- **Measurable field signatures:** unique predictions not explained by standard MHD — e.g., specific field topology, particle confinement times, or emission spectra that standard electromagnetism and plasma physics do not produce.
+
+### Distinguishing Experiments
+
+To separate the proposal from standard electromagnetism and plasma physics, an experiment must:
+
+- Reproduce the claimed field structure under controlled conditions with independent diagnostics (magnetic probes, Langmuir probes, optical emission).
+- Demonstrate particle formation or confinement attributable to the field geometry, with the mechanism ruled out for conventional plasma effects (pinch, mirror, magnetic reconnection).
+- Show a quantitative prediction (field strength, confinement time, scaling with current/pressure) that standard MHD does not make, and confirm it.
+- Be replicated by an independent group using the same published setup and diagnostics.
+
+None of these has, to the project's knowledge, been independently demonstrated for the Primer Fields claims. Treat all matter-formation and cosmological extrapolations as speculative.
+
 ### Sources to Locate
 
 - Primer Fields video series (YouTube / website)
@@ -239,14 +260,26 @@ For each influence, apply:
 
 ## Synthesis for Project
 
-| Influence | Geometric Concepts Relevant to Project | Caution |
-|-----------|----------------------------------------|---------|
-| **LaPoint** | Opposing bowl fields, recirculation, confinement geometry | Plasma $\to$ particle scaling unproven |
-| **Haramein** | Nested scales, horizon geometry, surface/volume ratios | Proton = BH claim conflicts with data |
-| **Keshe** | Plasma field structures, magnetic-gravitational coupling | Extraordinary claims need extraordinary evidence |
-| **Faraday** | Field lines as physical, induction reciprocity, tension/pressure | 19th century framework; not quantum |
-| **Tesla** | Rotating magnetic fields, resonance, polyphase geometry | Distinguish engineering from speculative claims |
-| **Laplace** | Potential theory, stability, short-range molecular forces, rotating nebulae | Pre-field theory; classical only |
+| Researcher | Established contribution | Potential conceptual connection | What must be tested |
+|------------|--------------------------|---------------------------------|---------------------|
+| **David LaPoint** | No independently peer-reviewed, reproduced result established to project knowledge. | Opposing/interacting magnetic-field structures; field-geometry-driven convergence, divergence, and recirculation; geometry as organising principle. | Field configuration, boundary conditions, field energy, stability, and measurable field signatures under controlled, independently replicated conditions; distinction from standard electromagnetism and plasma physics. |
+| **Nassim Haramein** | None established for proton-as-black-hole or vacuum-energy claims (non-standard proposals). | Nested scales; horizon geometry; surface-area/volume-to-mass relationships; rotation. | Proton gravitational-radius claim vs. conventional Schwarzschild result ($R_s \approx 10^{-54}$ m) and measured proton charge radius ($\approx 0.84$ fm); independent measurements required for any vacuum-energy or proton-mass derivation. |
+| **Mehran Keshe** | No independently replicated, peer-reviewed confirmation of energy-generation, gravity-control, or medical claims to project knowledge. | Plasma/field structures; magnetic and gravitational language for matter formation and field interactions. | A concrete, controlled claim (e.g., excess energy output, gravity modification) tested by independent replication under specified conditions. |
+| **Michael Faraday** | Electromagnetic induction (1831); field concept / lines of force; electrolysis laws; diamagnetism/paramagnetism; magneto-optic (Faraday) effect. | Fields as physical entities; lines of force with tension and pressure; induction reciprocity — a geometric way to think about field coupling. | Use induction as a concrete experimental benchmark: changing magnetic field produces electric field; connect historically to Maxwell's equations without claiming drawings prove a vortex-based spacetime model. |
+| **Nikola Tesla** | Polyphase AC system (1887–1888); induction motor; rotating magnetic field; Tesla coil / resonant transformer (1891). | Rotating magnetic fields, phase, circulation, and field coupling as analogues for the project's internal-circulation variables. | Distinguish established engineering achievements from broader, not independently demonstrated claims (wireless power at scale, longitudinal waves, cosmic-energy receivers). |
+| **Pierre-Simon Laplace** | Celestial mechanics (*Mécanique Céleste*); Laplace's equation $\nabla^2\phi = 0$; Laplace transform; nebular hypothesis; short-range molecular attraction/repulsion. | Potential theory; equilibrium and stability analysis; scale-dependent short-range interactions as conceptual connections, not evidence for the hypothesis. | Do not attribute modern field theory or quantum mechanics to Laplace; treat connections as analogies requiring independent mathematical development. |
+
+---
+
+## How to Use These Influences Responsibly
+
+Resemblance, analogy, or inspiration is **not proof** of a physical mechanism.
+
+- A visual or mathematical similarity between an influence's idea and the One Field Geometry hypothesis does not establish that the underlying physics is the same.
+- Established results (Faraday's induction, Tesla's rotating fields, Laplace's potential theory) should be cited as established only where independently supported; speculative or non-mainstream claims (LaPoint matter formation, Haramein proton-as-black-hole, Keshe energy generation/gravity control) must be labelled as proposals, not facts.
+- The hypothesis must stand or fall on its own quantitative predictions and experimental tests, not on the reputation or ideas of earlier researchers.
+- When an influence's proposal conflicts with established data (for example, a proton treated as a conventional Schwarzschild black hole predicts $R_s \sim 10^{-54}$ m, far below the measured charge radius of $\approx 0.84$ fm), state the conflict and identify what observation would resolve it.
+- Credit original material for attribution, but do not use it as independent validation of the hypothesis.
 
 ---
 

@@ -4,41 +4,70 @@ An exploratory research project investigating whether apparently different physi
 
 **Status:** Research hypothesis — not an established theory.
 
-## Quick Start
+## What this site contains
 
-### Local Preview
+A static research website with:
+
+- The central question and proposal (one underlying structure; complementary, internally circulating configurations).
+- An interactive Geometry Explorer (canvas) and a Scale Principle calculator (diameter–frequency–energy ansatz).
+- A Phenomena Atlas: electromagnetism, spin, photons, matter/antimatter, neutron decay, neutrinos, confinement, atomic spectra, gravity/black holes, compression/dispersion, entanglement, thermodynamics — each split into established result, proposed interpretation, and open questions.
+- Boundaries and transitions, the observer and measurement, living systems as organisational analogies.
+- Researchers and intellectual influences (LaPoint, Haramein, Keshe, Faraday, Tesla, Laplace), clearly separating established results from speculative claims.
+- Evidence, open questions, and falsifiers.
+- A research notebook linking to detailed documents in `research/`.
+
+## Where the research documents live
+
+Detailed research documents are in the `research/` directory:
+
+- `research/hypothesis.md` — working hypothesis and core design principles
+- `research/geometry-and-parameters.md` — two-centre description and candidate parameters
+- `research/physics-benchmarks.md` — quantitative benchmarks with verified values and sources
+- `research/transitions-and-boundaries.md` — comparison of critical thresholds
+- `research/observer-and-measurement.md` — detector chain and coupling factors
+- `research/biology-and-self-organisation.md` — cellular machinery as organisational analogies
+- `research/researchers-and-influences.md` — detailed review of LaPoint, Haramein, Keshe, Faraday, Tesla, Laplace
+- `research/open-questions.md` — missing derivations and falsifiers
+- `research/source-register.md` — primary and authoritative sources
+
+## Local preview
+
+The site is static (HTML, CSS, JavaScript, markdown). No build step is required.
 
 ```bash
-# Using Python
 python3 -m http.server 8000
-
-# Or using Node.js
-npx serve .
 ```
 
-Then open http://localhost:8000 in your browser.
+Then visit `http://localhost:8000/`.
 
-### Deployment
+## GitHub Pages deployment
 
-This repository is configured for GitHub Pages via GitHub Actions. Push to `main` branch to trigger deployment.
+The repository is configured for GitHub Pages via GitHub Actions (`.github/workflows/pages.yml`).
 
-The workflow (`.github/workflows/pages.yml`) builds and deploys the static site automatically.
+- The workflow deploys the static site (repository root, path `.`) to GitHub Pages.
+- It triggers on pushes to the repository's verified default branch, `kilo/cloudy-dragon-slz`, and on `workflow_dispatch`. Do not assume `main`.
+- Permissions: `contents: read`, `pages: write`, `id-token: write`.
+- No build step; `.git` internals are not published.
 
-## Repository Structure
+The expected URL, if Pages is enabled: `https://shek-hrd.github.io/one-field-geometry/`.
+
+**Manual action required:** GitHub Pages must be enabled in the repository settings (Settings → Pages, build from GitHub Actions) before the workflow can publish. The site is not claimed to be live unless a successful Pages deployment has been verified.
+
+## Repository structure
 
 ```
 /
-├── index.html                 # Main website
-├── README.md                  # This file
-├── .nojekyll                  # Disable Jekyll processing
+├── index.html                              # Main website
+├── README.md                               # This file
+├── ONE_FIELD_GEOMETRY_COPILOT_BRIEF.md     # Project handoff brief for coding agents
+├── .nojekyll                               # Disable Jekyll processing
 ├── assets/
 │   ├── css/
-│   │   └── main.css          # Stylesheet
-│   ├── js/
-│   │   ├── main.js           # Core interactions
-│   │   ├── calculators.js    # Interactive calculators
-│   │   └── geometry.js       # Geometry explorer
-│   └── images/               # Diagrams and figures
+│   │   └── main.css                        # Stylesheet
+│   └── js/
+│       ├── main.js                         # Core interactions (nav, tabs, scroll)
+│       ├── calculators.js                  # Interactive calculators
+│       └── geometry.js                     # Geometry explorer (canvas)
 ├── research/
 │   ├── hypothesis.md
 │   ├── geometry-and-parameters.md
@@ -46,15 +75,15 @@ The workflow (`.github/workflows/pages.yml`) builds and deploys the static site 
 │   ├── transitions-and-boundaries.md
 │   ├── observer-and-measurement.md
 │   ├── biology-and-self-organisation.md
-├── researchers-and-influences.md
+│   ├── researchers-and-influences.md
 │   ├── open-questions.md
 │   └── source-register.md
 └── .github/
     └── workflows/
-        └── pages.yml         # GitHub Pages deployment
+        └── pages.yml                       # GitHub Pages deployment
 ```
 
-## Labeling Conventions
+## Labeling conventions
 
 Throughout the site and research notes, content is labeled:
 
@@ -64,9 +93,12 @@ Throughout the site and research notes, content is labeled:
 - **Open Question** — A missing derivation, measurement, or explanation
 - **Testable Prediction** — A statement that could be checked by experiment or observation
 
+The hypothesis must stand or fall on its own quantitative predictions and experimental tests. Resemblance, analogy, or inspiration is not proof.
+
 ## Contributing
 
 This is a personal research notebook. Issues and discussions are welcome for:
+
 - Corrections to established physics references
 - Clarifications of hypotheses
 - Suggestions for testable predictions
